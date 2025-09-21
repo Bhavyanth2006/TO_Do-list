@@ -1,11 +1,16 @@
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
   min-height: 100vh;
   margin: 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  /* Soft blue gradient */
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  /* Subtle SVG pattern overlay */
+  background-image:
+    linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%),
+    url('data:image/svg+xml;utf8,<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="19" width="2" height="40" rx="1" fill="%23b6c6e6" fill-opacity="0.15"/><rect y="19" width="40" height="2" rx="1" fill="%23b6c6e6" fill-opacity="0.15"/></svg>');
 }
 
 .container {
@@ -118,4 +123,5 @@ li span:hover {
 .delete:hover {
   background: linear-gradient(135deg, #ff5858 0%, #f857a6 100%);
   transform: scale(1.08);
+
 }
